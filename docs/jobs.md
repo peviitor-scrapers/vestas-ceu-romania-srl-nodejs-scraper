@@ -10,8 +10,8 @@
 | Location | București |
 | Website | [https://www.vestas.com](https://www.vestas.com) |
 | Careers | [https://careers.vestas.com](https://careers.vestas.com) |
-| Last Scraped | 2026-12-15 |
+| Last Scraped | 2026-12-16 |
 
 ## Current Job Listings (0)
 
-_Generated: 2026-12-15T01:02:38.941Z_
+_Generated: 2026-12-16T02:04:03.596Z_
