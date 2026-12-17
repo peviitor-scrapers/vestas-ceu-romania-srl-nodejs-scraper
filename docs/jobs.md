@@ -1,4 +1,4 @@
-# VESTAS CEU ROMANIA S.R.L.
+# VESTAS CEU ROMANIA SRL
 
 ## Company Info
 
@@ -7,11 +7,11 @@
 | CIF | 23012802 |
 | Brand | VESTAS |
 | Status | activ |
-| Location | București |
+| Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR AV. POPIȘTEANU, NR.54A, CLADIREA 1, ET.2 |
 | Website | [https://www.vestas.com](https://www.vestas.com) |
 | Careers | [https://careers.vestas.com](https://careers.vestas.com) |
-| Last Scraped | 2026-12-16 |
+| Last Scraped | 2026-12-17 |
 
 ## Current Job Listings (0)
 
-_Generated: 2026-12-16T16:56:03.237Z_
+_Generated: 2026-12-17T12:40:18.040Z_
