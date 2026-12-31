@@ -10,8 +10,8 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR AV. POPIȘTEANU, NR.54A, CLADIREA 1, ET.2 |
 | Website | [https://www.vestas.com](https://www.vestas.com) |
 | Careers | [https://careers.vestas.com](https://careers.vestas.com) |
-| Last Scraped | 2026-12-30 |
+| Last Scraped | 2026-12-31 |
 
 ## Current Job Listings (0)
 
-_Generated: 2026-12-30T13:53:16.572Z_
+_Generated: 2026-12-31T14:06:26.843Z_
